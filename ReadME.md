@@ -8,6 +8,9 @@ Kulüp Bilgi Yönetim Sistemi (KBS), üniversite öğrencileri ve SKS birimleri 
   
   
 
+Youtube: https://www.youtube.com/watch?v=v6OLMKyyJC8
+
+
 ## Genel Bakış
 
   
@@ -170,4 +173,4 @@ Bu yapı sayesinde; kulüp yönetimi, etkinlik onayı veya şifre sıfırlama gi
 
 KBS, bir üniversitedeki kulüp ekosistemini uçtan uca dijitalleştirmeyi hedefleyen, modüler ve genişletilebilir bir uygulamadır. Hem öğrenci deneyimini iyileştirmeyi hem de SKS/idari birimlerin iş yükünü azaltmayı amaçlar. Kod tarafı React ve FastAPI üzerine kuruludur; ancak bu README, projeyi kullanan veya inceleyen kişiler için daha çok **ne işe yaradığına** ve **nasıl bir yapıda kurgulandığına** odaklanır.
 
-### Geliştirici  Mahmut Kerem Erden - k.erden03@gmail.com
+###  Mahmut Kerem Erden - k.erden03@gmail.com
